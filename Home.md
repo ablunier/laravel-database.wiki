@@ -1,4 +1,4 @@
-Laravel Database utilities. Easy repository pattern and more planned to be implemented.
+Laravel Database utilities. Easy repository pattern and more functionalities planned to be implemented.
 
 ## Reference.
 * [Repository](Repository).
